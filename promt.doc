@@ -1,0 +1,44 @@
+Act as a senior UI/UX designer and front-end developer.
+
+I have already built a DevConf 2026 landing page that contains:
+- Navigation bar
+- Hero section
+- Speaker showcase
+- Pricing section
+
+I need one additional section to replace the placeholder "Something Missing?".
+
+Create a modern FAQ (Frequently Asked Questions) section that perfectly matches the existing DevConf 2026 design.
+
+Requirements:
+- Theme: DevConf 2026 developer conference
+- Background: White (#FFFFFF)
+- Primary color: Blue (#2563EB)
+- Clean, minimal, and professional layout
+- Responsive design for desktop, tablet, and mobile
+- Use only semantic HTML5 and CSS (No JavaScript)
+- The section should fit naturally below the Pricing section.
+- Maximum width should align with the rest of the page.
+- Add a centered heading:
+  "Frequently Asked Questions"
+- Add a short subtitle explaining that attendees can find answers before registering.
+
+Include 6 realistic conference-related questions such as:
+1. Who should attend DevConf 2026?
+2. Is food included?
+3. Can I transfer my ticket?
+4. Will sessions be recorded?
+5. Do I receive a certificate?
+6. How do I contact the organizers?
+
+Display each FAQ inside a modern card with:
+- Rounded corners
+- Light border
+- Comfortable spacing
+- Blue question title
+- Dark gray answer text
+- Subtle hover effect
+
+Typography should match a modern tech conference website.
+
+Generate clean, well-structured HTML and CSS separately with meaningful class names and comments.

@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter";
+}
+
+.nav-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+
+.nav-childern-2 ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  list-style: none;
+}
+.arimo {
+  font-family: "arimo";
+}
+
+.nav-childern-2 a {
+  text-decoration: none;
+  color: #575757;
+  font-family: Arimo;
+}
+
+.commmon-btn {
+  background-color: #1d4ed8;
+  padding: 10px 25px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+}
+
+/* nav end */
+
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(./assets/banner.jpg);
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-content {
+  color: white;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  display: flex;
+}
+.hero-content h1 {
+  margin-bottom: 30px;
+  font-size: 60px;
+}
+.hero-content p {
+  margin-bottom: 300px;
+}
+
+/* hero end */
+
+/* speaker start */
+.speaker-parent {
+  padding: 4% 8% 8% 8%;
+}
+
+.speaker-parent h1 {
+  font-size: 50px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.speaker-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  left: 20px;
+}
+
+.speaker-category {
+  color: #2563eb;
+}
+
+.company-naem {
+  color: #575757;
+}
+
+.speaker-container article {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  margin: 10px;
+}
+
+.speaker-container article img {
+  width: 100%;
+  display: block;
+  border-radius: 10px 10px 0 0;
+}
+
+.speaker-container article p,
+.speaker-container article h3 {
+  padding-left: 25px;
+  padding-top: 25px;
+}
+/* speaker end */
+
+/* price section start */
+
+.price-parent h1 {
+  color: #0d1b2a;
+}
+
+.price-parent {
+  text-align: center;
+  line-height: 1.7;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding-top: 25px;
+}
+.card-category {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 32px;
+  margin: 10px;
+  line-height: 1.5;
+  width: 300px;
+}
+.card-category,
+.recommended-price {
+  text-align: left;
+}
+
+.recommended-price {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 32px;
+  margin: 10px;
+  background-color: #0d1b2a;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.5;
+  width: 300px;
+}
+
+.recommended-price h1 {
+  color: #ffffff;
+}
+
+.recommended-price p {
+  color: #93c5fd;
+}
+.recommended-price .plan-for-person {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.card-container .small-text-title {
+  color: #888888;
+}
+
+.card-container .price {
+  color: #0d1b2a;
+}
+.card-container button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: white;
+  padding: 10px 25px;
+  border-radius: 10px;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.card-container .team-btn {
+  color: #0d1b2a;
+  border: 1px solid #0d1b2a;
+}
+
+.card-category ul {
+  color: #333333;
+  text-align: left;
+}
+
+.card-category li {
+  margin-bottom: 12px;
+}
+
+.feature-available li::marker {
+  color: #2563eb;
+}
+
+.card-category hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 20px 0;
+}
+
+.recommended-price hr {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 20px 0;
+}
+
+.recommended-price ul {
+  color: rgba(255, 255, 255, 0.8);
+  text-align: left;
+}
+
+.recommended-price li {
+  margin-bottom: 12px;
+}
+
+.recommended-price button {
+  margin-top: 20px;
+  width: 100%;
+  background-color: #2563eb;
+  padding: 10px 25px;
+  border-radius: 10px;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.feature-available li::marker {
+  color: #2563eb;
+}
+
+/* price section end */
+
+/* FAQ start */
+.faq {
+  background-color: #ede9fe;
+  padding: 20px;
+  border: 3px dashed rgb(116, 2, 230);
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  margin: 40px 8%;
+  max-width: 1400px;
+}
+.faq-section-bg {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.faq-section-bg h1 {
+  color: #7c3aed;
+}
+
+.faq-section-bg h2 {
+  color: #9f67ea;
+}
+.faq-container {
+  display: grid;
+  grid-template-columns: 400px 400px 400px;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.faq-img {
+  grid-row: 1 / span 3;
+  display: flex;
+  align-items: center;
+}
+.faq-img img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.faq-card {
+  background-color: #e8dafd;
+  border-radius: 15px;
+  border: 5px solid #7c3aed;
+  padding: 20px;
+  color: #81038f;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Faq end */
+
+/* footer start */
+footer {
+  text-align: center;
+  /* margin-top: 70px !important; */
+  /* display: grid;
+  flex-template-columns: repeat(2, 1fr); */
+  /* justify-content: space-between;
+  gap: 15px; */
+  background-color: #fff0fe;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 8%;
+}
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 8%;
+}
+
+.footer-bottom-right {
+  display: flex;
+  gap: 20px;
+}
+.footer-bottom-right a {
+  text-decoration: none;
+  color: black;
+}
+.footer-top-right {
+  margin-right: 50px;
+}
+
+hr {
+  width: 90%;
+  margin: 30px auto;
+}
